@@ -1,0 +1,18 @@
+<svg width="900" height="520" viewBox="0 0 900 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Brand Differentiation Diagnosis Demo</title>
+  <desc id="desc">A result card showing the workflow: ask, validate, output.</desc>
+  <rect width="900" height="520" fill="#0f172a"/>
+  <rect x="34" y="34" width="832" height="452" rx="16" fill="#111827" stroke="#334155" stroke-width="2"/>
+  <text x="64" y="94" fill="#f8fafc" font-family="Arial, sans-serif" font-size="34" font-weight="700">Brand Differentiation Diagnosis</text>
+  <text x="64" y="136" fill="#94a3b8" font-family="Arial, sans-serif" font-size="18">Differentiation is not a slogan. It is a changed customer choice.</text>
+  <g font-family="Arial, sans-serif" font-size="24">
+    <rect x="64" y="178" width="772" height="64" rx="10" fill="#1e293b"/>
+    <text x="90" y="218" fill="#e2e8f0">1. Ask who compares you with what</text>
+    <rect x="64" y="264" width="772" height="64" rx="10" fill="#1e293b"/>
+    <text x="90" y="304" fill="#e2e8f0">2. Validate facts, perception, retelling, choice</text>
+    <rect x="64" y="350" width="772" height="64" rx="10" fill="#1e293b"/>
+    <text x="90" y="390" fill="#e2e8f0">3. Output status, product tasks, market test</text>
+  </g>
+  <text x="64" y="458" fill="#38bdf8" font-family="Arial, sans-serif" font-size="24" font-weight="700">Result: a choice reason users can perceive, compare, and repeat.</text>
+</svg>
+
