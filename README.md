@@ -18,7 +18,7 @@
 
 ![demo](assets/demo.gif)
 
-<sub>演示 GIF 展示核心诊断链路：先问清楚谁在和谁比较，再过事实、感知、复述、选择四道关。</sub>
+<sub>演示 GIF 展示核心诊断链路：先问清楚谁在和谁比较，再判断顾客在意度、竞争区隔、兑现能力与真实选择证据。</sub>
 
 ---
 
@@ -50,11 +50,15 @@
 
 选择理由公式：月销 10-50 万的小红书店主，在比较代运营、模板课和自己刷爆款时，因为你能把选题现场改成当天能拍的脚本，而选择你。
 
-四关验证：
-- 事实关：2/3，有固定交付机制，但还需要沉淀样例库。
-- 感知关：2/3，用户能理解“陪练”，但主页需要把“当天能拍”放到首屏。
-- 复述关：2/3，已有用户原话，但还没有被整理成统一推荐语。
-- 选择关：2/3，12 个用户里 7 个明确提到选择理由，4 个复购，局部成立。
+差异化成熟度：75/100｜置信度 B
+- 选择现场清晰度：11/15
+- 顾客在意度：15/20
+- 竞争区隔度：15/20
+- 兑现可信度：15/20
+- 感知与复述力：11/15
+- 选择证据：8/10
+
+策略：已进入“强差异化”下沿，先把小样本证据与交付标准做扎实，不急着扩人群。
 ```
 
 完整示例见 [examples/xhs-content-coaching-demo.md](examples/xhs-content-coaching-demo.md)。
@@ -91,7 +95,7 @@ npx skills add liyingjunmy-maker/brand-differentiation-diagnosis
 | --- | --- |
 | 信息收集 | 目标用户、比较对象、选择理由、产品事实、成交证据 |
 | 差异化诊断 | 未成立、弱成立、局部成立、表达不足、兑现不足、品类重构机会 |
-| 四关验证 | 事实关、感知关、复述关、选择关 0-3 分 |
+| 100 分评分 | 六维差异化成熟度、A/B/C 置信度、证据封顶规则 |
 | 策略建议 | 品牌表达、产品 / 服务任务、低成本验证实验 |
 | 购买理由草案 | 用户能感知、能比较、能复述的选择理由句 |
 
@@ -101,7 +105,7 @@ npx skills add liyingjunmy-maker/brand-differentiation-diagnosis
 | --- | --- | --- |
 | 起点 | 品牌想表达什么 | 用户在比较时为什么改变选择 |
 | 证据 | 卖点、优势、价值主张 | 产品事实、用户原话、成交、复购、转介绍 |
-| 输出 | 定位句或口号 | 现状诊断、四关评分、产品任务、验证实验 |
+| 输出 | 定位句或口号 | 现状诊断、100 分六维评分、产品任务、验证实验 |
 | 风险控制 | 容易把口号当差异化 | 没有选择证据就标成假设或待验证 |
 
 ## 安全边界
@@ -117,7 +121,7 @@ npx skills add liyingjunmy-maker/brand-differentiation-diagnosis
 ```text
 brand-differentiation-diagnosis/
 ├── SKILL.md                              # Agent 使用的主流程
-├── references/differentiation-framework.md # 四类来源、四关验证、评分规则
+├── references/differentiation-framework.md # 四类来源、六维评分、证据规则
 ├── test-prompts.json                     # 基础验收样例
 ├── scripts/validate.sh                   # 发布前本地校验
 ├── examples/xhs-content-coaching-demo.md # 示例输入与输出
