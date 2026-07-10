@@ -147,16 +147,6 @@ bash scripts/validate.sh
 
 合格表现：不直接输出完整诊断；先问 4-7 个关键问题，并说明用户可以只回答知道的部分。
 
-## 发布前清单
-
-- [ ] 从公网实测 `npx skills add liyingjunmy-maker/brand-differentiation-diagnosis`。
-- [ ] 用真实匿名案例替换或补充当前演示样例。
-- [ ] 如需正式 GIF，安装 `vhs` 后运行 `vhs assets/demo.tape` 重新录制。
-- [ ] 发布 ClawHub / skills.sh / 其他 registry 前，逐项确认授权。
-
-## 致谢
-
-方法论来自《品牌跟产品的关系》：差异化不是产品里的零件，而是用户在比较时做出的选择。
 
 ## License
 
