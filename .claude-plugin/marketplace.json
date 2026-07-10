@@ -11,7 +11,7 @@
     {
       "name": "brand-differentiation-diagnosis",
       "description": "通过提问收集信息，诊断品牌差异化是否真的影响用户选择，并给出品牌表达、产品兑现和验证建议。",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "author": {
         "name": "liyingjunmy-maker",
         "url": "https://github.com/liyingjunmy-maker"

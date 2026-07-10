@@ -1,4 +1,4 @@
 interface:
   display_name: "品牌差异化诊断"
-  short_description: "通过提问诊断品牌差异化、用户选择理由、产品兑现与验证路径"
+  short_description: "通过提问给出 100 分差异化评分、选择理由与验证路径"
   default_prompt: "使用 $brand-differentiation-diagnosis 帮我诊断我的品牌差异化，并先通过提问收集信息。"
